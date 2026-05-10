@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="473_VoMinhTu_Thuchanh6/473_VoMinhTu_Thuchanh6.csproj" Id="86681ba3-0ba0-4aa1-a68d-3682b9b44e1e" />
+  <Project Path="Client/Client.csproj" Id="94677088-9961-4faa-bec2-668252ad2049" />
+  <Project Path="Server/Server.csproj" Id="11d63424-cfd5-40c5-8575-4562a510b3ee" />
+</Solution>
